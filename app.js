@@ -590,7 +590,11 @@
   function renderExercise(host, ex, num, total, next) {
     host.innerHTML = '';
     var c = el('div', 'card');
-    c.appendChild(el('div', 'small mut', 'تدريب ' + num + ' من ' + total + ' · ' + (KIND_LABEL[ex.kind] || '')));
+    var hd = el('div', 'row');
+    hd.style.justifyContent = 'space-between';
+    hd.appendChild(el('div', 'small mut', 'تدريب ' + num + ' من ' + total));
+    hd.appendChild(el('span', 'tag', KIND_LABEL[ex.kind] || ''));
+    c.appendChild(hd);
 
     if (ex.kind === 'mcq' || ex.kind === 'rev' || ex.kind === 'listen') {
       var q = el('div', 'q');

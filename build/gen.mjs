@@ -31,7 +31,10 @@ const manifest = {
   count: items.length,
   items
 };
-fs.writeFileSync(new URL('../manifest.json', import.meta.url), JSON.stringify(manifest, null, 1) + '\n');
+const mjson = JSON.stringify(manifest, null, 1) + '\n';
+fs.writeFileSync(new URL('../manifest.json', import.meta.url), mjson);
+fs.mkdirSync(new URL('../audio/', import.meta.url), { recursive: true });
+fs.writeFileSync(new URL('../audio/manifest.json', import.meta.url), mjson);
 fs.writeFileSync(new URL('../version.json', import.meta.url), JSON.stringify({ build, date: new Date().toISOString().slice(0, 10) }, null, 1) + '\n');
 
 const byKind = {
