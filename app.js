@@ -34,6 +34,18 @@
     return r;
   }
   function pick(a) { return a[Math.floor(Math.random() * a.length)]; }
+  var RECENT = [];
+  function freshPick(arr, keyFn) {
+    for (var t = 0; t < 12; t++) {
+      var x = pick(arr);
+      if (RECENT.indexOf(keyFn(x)) === -1) {
+        RECENT.push(keyFn(x)); if (RECENT.length > 10) RECENT.shift(); return x;
+      }
+    }
+    var y = pick(arr);
+    RECENT.push(keyFn(y)); if (RECENT.length > 10) RECENT.shift();
+    return y;
+  }
   function norm(s) {
     return String(s || '').toLowerCase().replace(/[.,!?;:"«»()\[\]]/g, ' ')
       .replace(/\s+/g, ' ').trim().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
@@ -493,13 +505,13 @@
 
   /* ---------------- exercises ---------------- */
   function exMcq() {
-    var v = pick(C.vocab);
+    var v = freshPick(C.vocab, function (x) { return x.id; });
     var others = shuffle(C.vocab.filter(function (x) { return x.id !== v.id; })).slice(0, 3);
     var opts = shuffle(others.map(function (o) { return o.ar; }).concat([v.ar]));
     return { kind: 'mcq', audioId: 'w_' + v.id, prompt: v.it, hint: 'اختار المعنى الصح', options: opts, answer: opts.indexOf(v.ar), ref: v.id };
   }
   function exRev() {
-    var v = pick(C.vocab);
+    var v = freshPick(C.vocab, function (x) { return x.id; });
     var others = shuffle(C.vocab.filter(function (x) { return x.id !== v.id; })).slice(0, 3);
     var opts = shuffle(others.map(function (o) { return o.it; }).concat([v.it]));
     return { kind: 'rev', prompt: v.ar, hint: 'اختار الكلمة الإيطالية', options: opts, answer: opts.indexOf(v.it), ref: v.id };
@@ -509,18 +521,18 @@
       return a.concat(d.lines.map(function (l, i) { return { id: 'dl_' + d.id + '_' + (i + 1), it: l.it, ar: l.ar }; }));
     }, []));
     pool = pool.filter(function (p) { var w = p.it.split(/\s+/); return w.length >= 4 && w.length <= 9; });
-    var p = pick(pool);
+    var p = freshPick(pool, function (x) { return x.it; });
     return { kind: 'order', prompt: p.ar, answer: p.it, hint: 'رتّب الكلمات', audioId: p.id.indexOf('dl_') === 0 ? p.id : 'ph_' + p.id };
   }
   function exFill() { return { kind: 'fill', drill: pick(C.drills) }; }
   function exListen() {
-    var p = pick(C.phrases);
+    var p = freshPick(C.phrases, function (x) { return x.id; });
     var others = shuffle(C.phrases.filter(function (x) { return x.id !== p.id; })).slice(0, 3);
     var opts = shuffle(others.map(function (o) { return o.it; }).concat([p.it]));
     return { kind: 'listen', audioId: 'ph_' + p.id, prompt: p.it, hint: 'اسمع واختار الجملة الصح', options: opts, answer: opts.indexOf(p.it) };
   }
   function exTranslate() {
-    var p = pick(C.phrases);
+    var p = freshPick(C.phrases, function (x) { return x.id; });
     return { kind: 'translate', prompt: p.ar, answer: p.it, hint: 'اكتبها بالإيطالي' };
   }
   function nextExercise(used) {
@@ -620,6 +632,7 @@
           });
           record(ok);
           if (!ok) addMistake({ t: 'ex', ref: ex.ref || '', text: ex.prompt, ar: ex.answer != null ? ex.options[ex.answer] : '' });
+          c.appendChild(el('div', 'fb ' + (ok ? 'ok' : 'no'), ok ? 'صح! 👏' : 'الصح: <span class="it">' + esc(ex.options[ex.answer]) + '</span>'));
           var nb = el('button', 'btn ' + (ok ? 'primary' : 'gold'), num >= total ? 'شوف النتيجة' : 'التالي');
           nb.type = 'button';
           nb.addEventListener('click', function () { next(ok); });
