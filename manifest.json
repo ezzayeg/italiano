@@ -1,0 +1,1029 @@
+{
+ "app": "إيطاليانو",
+ "level": "B1",
+ "build": "2026-12-13.1",
+ "note": "كل جملة إيطالية محتاجة نطق. الملف المتوقع: audio/<id>.mp3 — ولو مش موجود التطبيق بيستخدم نطق المتصفح.",
+ "count": 255,
+ "items": [
+  {
+   "id": "w_v01",
+   "text": "il conto"
+  },
+  {
+   "id": "w_v02",
+   "text": "il coperto"
+  },
+  {
+   "id": "w_v03",
+   "text": "la prenotazione"
+  },
+  {
+   "id": "w_v04",
+   "text": "il primo"
+  },
+  {
+   "id": "w_v05",
+   "text": "il cameriere"
+  },
+  {
+   "id": "w_v06",
+   "text": "la mancia"
+  },
+  {
+   "id": "w_v07",
+   "text": "senza glutine"
+  },
+  {
+   "id": "w_v08",
+   "text": "il bicchiere"
+  },
+  {
+   "id": "w_v09",
+   "text": "la specialità"
+  },
+  {
+   "id": "w_v10",
+   "text": "il frigorifero"
+  },
+  {
+   "id": "w_v11",
+   "text": "il biglietto"
+  },
+  {
+   "id": "w_v12",
+   "text": "il binario"
+  },
+  {
+   "id": "w_v13",
+   "text": "la coincidenza"
+  },
+  {
+   "id": "w_v14",
+   "text": "in ritardo"
+  },
+  {
+   "id": "w_v15",
+   "text": "la fermata"
+  },
+  {
+   "id": "w_v16",
+   "text": "l'abbonamento"
+  },
+  {
+   "id": "w_v17",
+   "text": "lo sciopero"
+  },
+  {
+   "id": "w_v18",
+   "text": "il traffico"
+  },
+  {
+   "id": "w_v19",
+   "text": "parcheggiare"
+  },
+  {
+   "id": "w_v20",
+   "text": "il capolinea"
+  },
+  {
+   "id": "w_v21",
+   "text": "il colloquio"
+  },
+  {
+   "id": "w_v22",
+   "text": "lo stipendio"
+  },
+  {
+   "id": "w_v23",
+   "text": "il turno"
+  },
+  {
+   "id": "w_v24",
+   "text": "lo straordinario"
+  },
+  {
+   "id": "w_v25",
+   "text": "la scadenza"
+  },
+  {
+   "id": "w_v26",
+   "text": "il cliente"
+  },
+  {
+   "id": "w_v27",
+   "text": "la riunione"
+  },
+  {
+   "id": "w_v28",
+   "text": "assumere"
+  },
+  {
+   "id": "w_v29",
+   "text": "licenziarsi"
+  },
+  {
+   "id": "w_v30",
+   "text": "l'esperienza"
+  },
+  {
+   "id": "w_v31",
+   "text": "il mal di gola"
+  },
+  {
+   "id": "w_v32",
+   "text": "la ricetta"
+  },
+  {
+   "id": "w_v33",
+   "text": "la farmacia"
+  },
+  {
+   "id": "w_v34",
+   "text": "il pronto soccorso"
+  },
+  {
+   "id": "w_v35",
+   "text": "la febbre"
+  },
+  {
+   "id": "w_v36",
+   "text": "il dolore"
+  },
+  {
+   "id": "w_v37",
+   "text": "la visita"
+  },
+  {
+   "id": "w_v38",
+   "text": "l'allergia"
+  },
+  {
+   "id": "w_v39",
+   "text": "riposare"
+  },
+  {
+   "id": "w_v40",
+   "text": "la pressione"
+  },
+  {
+   "id": "w_v41",
+   "text": "il conto corrente"
+  },
+  {
+   "id": "w_v42",
+   "text": "il bonifico"
+  },
+  {
+   "id": "w_v43",
+   "text": "il prelievo"
+  },
+  {
+   "id": "w_v44",
+   "text": "la carta di credito"
+  },
+  {
+   "id": "w_v45",
+   "text": "lo sportello"
+  },
+  {
+   "id": "w_v46",
+   "text": "la fila"
+  },
+  {
+   "id": "w_v47",
+   "text": "il codice fiscale"
+  },
+  {
+   "id": "w_v48",
+   "text": "la raccomandata"
+  },
+  {
+   "id": "w_v49",
+   "text": "il pacco"
+  },
+  {
+   "id": "w_v50",
+   "text": "firmare"
+  },
+  {
+   "id": "w_v51",
+   "text": "l'affitto"
+  },
+  {
+   "id": "w_v52",
+   "text": "l'arredamento"
+  },
+  {
+   "id": "w_v53",
+   "text": "il padrone di casa"
+  },
+  {
+   "id": "w_v54",
+   "text": "la bolletta"
+  },
+  {
+   "id": "w_v55",
+   "text": "il riscaldamento"
+  },
+  {
+   "id": "w_v56",
+   "text": "il piano"
+  },
+  {
+   "id": "w_v57",
+   "text": "la cantina"
+  },
+  {
+   "id": "w_v58",
+   "text": "traslocare"
+  },
+  {
+   "id": "w_v59",
+   "text": "il vicino"
+  },
+  {
+   "id": "w_v60",
+   "text": "la caparra"
+  },
+  {
+   "id": "w_v61",
+   "text": "lo sconto"
+  },
+  {
+   "id": "w_v62",
+   "text": "la cassa"
+  },
+  {
+   "id": "w_v63",
+   "text": "la taglia"
+  },
+  {
+   "id": "w_v64",
+   "text": "il resto"
+  },
+  {
+   "id": "w_v65",
+   "text": "la ricevuta"
+  },
+  {
+   "id": "w_v66",
+   "text": "cambiare"
+  },
+  {
+   "id": "w_v67",
+   "text": "il mercato"
+  },
+  {
+   "id": "w_v68",
+   "text": "la scadenza del prodotto"
+  },
+  {
+   "id": "w_v69",
+   "text": "gratis"
+  },
+  {
+   "id": "w_v70",
+   "text": "lo scaffale"
+  },
+  {
+   "id": "w_v71",
+   "text": "la valigia"
+  },
+  {
+   "id": "w_v72",
+   "text": "il volo"
+  },
+  {
+   "id": "w_v73",
+   "text": "la camera doppia"
+  },
+  {
+   "id": "w_v74",
+   "text": "la colazione"
+  },
+  {
+   "id": "w_v75",
+   "text": "il check-in"
+  },
+  {
+   "id": "w_v76",
+   "text": "la prenotazione alberghiera"
+  },
+  {
+   "id": "w_v77",
+   "text": "il centro storico"
+  },
+  {
+   "id": "w_v78",
+   "text": "la gita"
+  },
+  {
+   "id": "w_v79",
+   "text": "lo sciopero dei treni"
+  },
+  {
+   "id": "w_v80",
+   "text": "la guida"
+  },
+  {
+   "id": "w_v81",
+   "text": "preoccupato"
+  },
+  {
+   "id": "w_v82",
+   "text": "arrabbiarsi"
+  },
+  {
+   "id": "w_v83",
+   "text": "stufo"
+  },
+  {
+   "id": "w_v84",
+   "text": "sorpreso"
+  },
+  {
+   "id": "w_v85",
+   "text": "orgoglioso"
+  },
+  {
+   "id": "w_v86",
+   "text": "deluso"
+  },
+  {
+   "id": "w_v87",
+   "text": "la fiducia"
+  },
+  {
+   "id": "w_v88",
+   "text": "gentile"
+  },
+  {
+   "id": "w_v89",
+   "text": "testardo"
+  },
+  {
+   "id": "w_v90",
+   "text": "il coraggio"
+  },
+  {
+   "id": "w_v91",
+   "text": "lo smartphone"
+  },
+  {
+   "id": "w_v92",
+   "text": "la connessione"
+  },
+  {
+   "id": "w_v93",
+   "text": "scaricare"
+  },
+  {
+   "id": "w_v94",
+   "text": "la password"
+  },
+  {
+   "id": "w_v95",
+   "text": "l'allegato"
+  },
+  {
+   "id": "w_v96",
+   "text": "il messaggio vocale"
+  },
+  {
+   "id": "w_v97",
+   "text": "ricaricare"
+  },
+  {
+   "id": "w_v98",
+   "text": "lo schermo"
+  },
+  {
+   "id": "w_v99",
+   "text": "l'app"
+  },
+  {
+   "id": "w_v100",
+   "text": "il profilo"
+  },
+  {
+   "id": "lx_l01_1",
+   "text": "Ogni mattina prendo un caffè al bar sotto casa."
+  },
+  {
+   "id": "lx_l01_2",
+   "text": "Noi studiamo l'italiano da sei mesi."
+  },
+  {
+   "id": "lx_l01_3",
+   "text": "Non posso venire stasera perché devo lavorare."
+  },
+  {
+   "id": "lx_l02_1",
+   "text": "Ieri ho perso l'autobus e sono arrivato tardi."
+  },
+  {
+   "id": "lx_l02_2",
+   "text": "Da bambino andavo sempre al mare con mio nonno."
+  },
+  {
+   "id": "lx_l02_3",
+   "text": "Fuori pioveva e non c'era nessuno per strada."
+  },
+  {
+   "id": "lx_l02_4",
+   "text": "Stavo uscendo quando mi ha chiamato il capo."
+  },
+  {
+   "id": "lx_l03_1",
+   "text": "Domani parlerò con il mio capo."
+  },
+  {
+   "id": "lx_l03_2",
+   "text": "Non so se potrò arrivare prima delle otto."
+  },
+  {
+   "id": "lx_l03_3",
+   "text": "Non risponde: avrà il telefono in silenzioso."
+  },
+  {
+   "id": "lx_l04_1",
+   "text": "Vorrei un caffè, per favore."
+  },
+  {
+   "id": "lx_l04_2",
+   "text": "Secondo me dovresti parlarne con lui."
+  },
+  {
+   "id": "lx_l04_3",
+   "text": "Potrebbe portarmi il conto, per favore?"
+  },
+  {
+   "id": "lx_l04_4",
+   "text": "Se avessi più soldi, cambierei casa."
+  },
+  {
+   "id": "lx_l05_1",
+   "text": "Penso che tu abbia ragione."
+  },
+  {
+   "id": "lx_l05_2",
+   "text": "Spero che venga anche lei."
+  },
+  {
+   "id": "lx_l05_3",
+   "text": "È importante che tu sia puntuale."
+  },
+  {
+   "id": "lx_l05_4",
+   "text": "Voglio che tu mi chiami appena arrivi."
+  },
+  {
+   "id": "lx_l06_1",
+   "text": "So che lui lavora qui da dieci anni."
+  },
+  {
+   "id": "lx_l06_2",
+   "text": "È vero che il treno è in ritardo."
+  },
+  {
+   "id": "lx_l06_3",
+   "text": "Mi sembra che questo ristorante sia troppo caro."
+  },
+  {
+   "id": "lx_l06_4",
+   "text": "Benché sia stanco, vengo con voi."
+  },
+  {
+   "id": "lx_l07_1",
+   "text": "Il libro? L'ho già letto."
+  },
+  {
+   "id": "lx_l07_2",
+   "text": "Le chiavi le ho messe sul tavolo."
+  },
+  {
+   "id": "lx_l07_3",
+   "text": "Vorrei del pane, ma non ne ho bisogno oggi."
+  },
+  {
+   "id": "lx_l07_4",
+   "text": "Quanti fratelli hai? Ne ho due."
+  },
+  {
+   "id": "lx_l07_5",
+   "text": "Le ho chiamate tutte e tre."
+  },
+  {
+   "id": "lx_l08_1",
+   "text": "Gli ho detto che arrivo alle sei."
+  },
+  {
+   "id": "lx_l08_2",
+   "text": "Le mando il messaggio subito."
+  },
+  {
+   "id": "lx_l08_3",
+   "text": "Mi sembra una buona idea."
+  },
+  {
+   "id": "lx_l08_4",
+   "text": "Ci manca solo il pane."
+  },
+  {
+   "id": "lx_l09_1",
+   "text": "Me lo puoi spiegare di nuovo?"
+  },
+  {
+   "id": "lx_l09_2",
+   "text": "Te la mando per email."
+  },
+  {
+   "id": "lx_l09_3",
+   "text": "Glielo dico domani."
+  },
+  {
+   "id": "lx_l10_1",
+   "text": "Vado al mercato con la mia amica."
+  },
+  {
+   "id": "lx_l10_2",
+   "text": "Il libro è sul tavolo della cucina."
+  },
+  {
+   "id": "lx_l10_3",
+   "text": "Abitiamo nel centro della città."
+  },
+  {
+   "id": "lx_l11_1",
+   "text": "Vivo al Cairo, ma lavoro in un ufficio a Giza."
+  },
+  {
+   "id": "lx_l11_2",
+   "text": "Vado da mia madre ogni venerdì."
+  },
+  {
+   "id": "lx_l11_3",
+   "text": "Studio l'italiano da due anni."
+  },
+  {
+   "id": "lx_l11_4",
+   "text": "Ci vediamo tra un'ora."
+  },
+  {
+   "id": "lx_l12_1",
+   "text": "Questo esame è più difficile del precedente."
+  },
+  {
+   "id": "lx_l12_2",
+   "text": "È il ristorante migliore della zona."
+  },
+  {
+   "id": "lx_l12_3",
+   "text": "Il mio italiano è migliorato molto quest'anno."
+  },
+  {
+   "id": "lx_l13_1",
+   "text": "Se avessi più tempo, studierei anche il francese."
+  },
+  {
+   "id": "lx_l13_2",
+   "text": "Se fossi in te, accetterei l'offerta."
+  },
+  {
+   "id": "lx_l13_3",
+   "text": "Se avessi saputo, sarei venuto prima."
+  },
+  {
+   "id": "lx_l14_1",
+   "text": "Prendi la prima strada a destra."
+  },
+  {
+   "id": "lx_l14_2",
+   "text": "Fatemi sapere se avete bisogno."
+  },
+  {
+   "id": "lx_l14_3",
+   "text": "Mi scusi, può ripetere più lentamente?"
+  },
+  {
+   "id": "lx_l14_4",
+   "text": "Non preoccuparti, ci penso io."
+  },
+  {
+   "id": "lx_l15_1",
+   "text": "Mi sono svegliato tardi e ho perso il treno."
+  },
+  {
+   "id": "lx_l15_2",
+   "text": "Ci vediamo domani alle sette."
+  },
+  {
+   "id": "lx_l15_3",
+   "text": "In centro ci sono troppi turisti."
+  },
+  {
+   "id": "lx_l15_4",
+   "text": "Ci vuole pazienza con questo lavoro."
+  },
+  {
+   "id": "lx_l16_1",
+   "text": "Avrei voluto aiutarti, ma non potevo."
+  },
+  {
+   "id": "lx_l16_2",
+   "text": "Ha detto che sarebbe arrivato alle nove."
+  },
+  {
+   "id": "lx_l17_1",
+   "text": "Siccome pioveva, siamo rimasti a casa."
+  },
+  {
+   "id": "lx_l17_2",
+   "text": "Volevo venire, però avevo già un impegno."
+  },
+  {
+   "id": "lx_l17_3",
+   "text": "Non mi piace il caldo; inoltre quest'anno è umidissimo."
+  },
+  {
+   "id": "lx_l18_1",
+   "text": "Nel 1950 la famiglia si trasferì al nord."
+  },
+  {
+   "id": "lx_l18_2",
+   "text": "«Non lo so», rispose lui."
+  },
+  {
+   "id": "lx_l19_1",
+   "text": "In bocca al lupo per l'esame domani!"
+  },
+  {
+   "id": "lx_l19_2",
+   "text": "Non vedo l'ora di rivederti."
+  },
+  {
+   "id": "lx_l19_3",
+   "text": "Domani facciamo il punto sul progetto."
+  },
+  {
+   "id": "lx_l20_1",
+   "text": "Secondo me, è meglio aspettare un altro mese."
+  },
+  {
+   "id": "lx_l20_2",
+   "text": "Sono d'accordo con te, ma dipende dai costi."
+  },
+  {
+   "id": "dl_d1_1",
+   "text": "Buonasera, avete una prenotazione?"
+  },
+  {
+   "id": "dl_d1_2",
+   "text": "Sì, a nome Kirollos, per due persone alle otto."
+  },
+  {
+   "id": "dl_d1_3",
+   "text": "Perfetto, il tavolo vicino alla finestra. Questo è il menù."
+  },
+  {
+   "id": "dl_d1_4",
+   "text": "Grazie. Qual è la specialità della casa?"
+  },
+  {
+   "id": "dl_d1_5",
+   "text": "La carbonara è ottima, e anche il pesce fresco."
+  },
+  {
+   "id": "dl_d1_6",
+   "text": "Allora prendo una carbonara e un'acqua naturale."
+  },
+  {
+   "id": "dl_d1_7",
+   "text": "Va bene. Volete anche il dolce?"
+  },
+  {
+   "id": "dl_d1_8",
+   "text": "Più tardi, forse. Per ora basta così, grazie."
+  },
+  {
+   "id": "dl_d2_1",
+   "text": "Buongiorno, vorrei un biglietto per Firenze."
+  },
+  {
+   "id": "dl_d2_2",
+   "text": "Solo andata o andata e ritorno?"
+  },
+  {
+   "id": "dl_d2_3",
+   "text": "Andata e ritorno, per domani mattina."
+  },
+  {
+   "id": "dl_d2_4",
+   "text": "C'è un treno alle sette e mezza, ma è in ritardo di dieci minuti."
+  },
+  {
+   "id": "dl_d2_5",
+   "text": "Va bene. Devo cambiare a Bologna?"
+  },
+  {
+   "id": "dl_d2_6",
+   "text": "No, è diretto. Il binario è il cinque."
+  },
+  {
+   "id": "dl_d2_7",
+   "text": "Grazie. Quanto costa in tutto?"
+  },
+  {
+   "id": "dl_d2_8",
+   "text": "Trentadue euro in tutto. Accettiamo anche la carta."
+  },
+  {
+   "id": "dl_d3_1",
+   "text": "Allora, a che punto siamo con il progetto?"
+  },
+  {
+   "id": "dl_d3_2",
+   "text": "Direi che siamo quasi pronti, ma mancano ancora i dati del cliente."
+  },
+  {
+   "id": "dl_d3_3",
+   "text": "Mi sembra che ci sia un problema di comunicazione."
+  },
+  {
+   "id": "dl_d3_4",
+   "text": "Hai ragione. Ho scritto tre volte, però non hanno risposto."
+  },
+  {
+   "id": "dl_d3_5",
+   "text": "Va bene. Vorrei che tu chiamassi direttamente il loro responsabile."
+  },
+  {
+   "id": "dl_d3_6",
+   "text": "Lo faccio subito. Se non risponde entro oggi, ti aggiorno domani mattina."
+  },
+  {
+   "id": "dl_d3_7",
+   "text": "Perfetto. Comunque la scadenza resta venerdì."
+  },
+  {
+   "id": "dl_d3_8",
+   "text": "Sì, ce la faremo."
+  },
+  {
+   "id": "dl_d4_1",
+   "text": "Buongiorno, si accomodi. Che problemi ha?"
+  },
+  {
+   "id": "dl_d4_2",
+   "text": "Ho mal di gola e febbre da tre giorni."
+  },
+  {
+   "id": "dl_d4_3",
+   "text": "Ha preso qualcosa?"
+  },
+  {
+   "id": "dl_d4_4",
+   "text": "Solo un antidolorifico ieri sera."
+  },
+  {
+   "id": "dl_d4_5",
+   "text": "Apra la bocca, per favore. Sì, è un'infezione."
+  },
+  {
+   "id": "dl_d4_6",
+   "text": "Devo prendere antibiotici?"
+  },
+  {
+   "id": "dl_d4_7",
+   "text": "Sì, Le scrivo una ricetta. Riposi e beva molta acqua."
+  },
+  {
+   "id": "dl_d4_8",
+   "text": "Va bene, grazie mille, dottore."
+  },
+  {
+   "id": "dl_d5_1",
+   "text": "Buongiorno, come posso aiutarla?"
+  },
+  {
+   "id": "dl_d5_2",
+   "text": "Vorrei aprire un conto corrente."
+  },
+  {
+   "id": "dl_d5_3",
+   "text": "Ha un documento e il codice fiscale?"
+  },
+  {
+   "id": "dl_d5_4",
+   "text": "Sì, ho il passaporto e il codice fiscale. Quanto costa il conto?"
+  },
+  {
+   "id": "dl_d5_5",
+   "text": "Sei euro al mese, ma il primo anno è gratis."
+  },
+  {
+   "id": "dl_d5_6",
+   "text": "E per i bonifici dall'estero?"
+  },
+  {
+   "id": "dl_d5_7",
+   "text": "Il bonifico dall'estero costa quindici euro."
+  },
+  {
+   "id": "dl_d5_8",
+   "text": "Capito. Allora procediamo, grazie."
+  },
+  {
+   "id": "dl_d6_1",
+   "text": "Buonasera, ho visto l'annuncio per il bilocale in centro."
+  },
+  {
+   "id": "dl_d6_2",
+   "text": "Sì, è ancora libero. È al secondo piano, senza ascensore."
+  },
+  {
+   "id": "dl_d6_3",
+   "text": "Quanto è l'affitto?"
+  },
+  {
+   "id": "dl_d6_4",
+   "text": "Ottocento euro al mese, bollette escluse."
+  },
+  {
+   "id": "dl_d6_5",
+   "text": "È ammobiliata? E quanto è la caparra?"
+  },
+  {
+   "id": "dl_d6_6",
+   "text": "Sì, è ammobiliata. La caparra è di due mensilità."
+  },
+  {
+   "id": "dl_d6_7",
+   "text": "Posso vederla domani pomeriggio?"
+  },
+  {
+   "id": "dl_d6_8",
+   "text": "Certo, alle cinque va bene. Le mando l'indirizzo."
+  },
+  {
+   "id": "ph_p01",
+   "text": "Vorrei prenotare un tavolo per due persone."
+  },
+  {
+   "id": "ph_p02",
+   "text": "Scusi, dov'è la stazione più vicina?"
+  },
+  {
+   "id": "ph_p03",
+   "text": "Non ho capito, può ripetere più lentamente?"
+  },
+  {
+   "id": "ph_p04",
+   "text": "Quanto tempo ci vuole per arrivare in centro?"
+  },
+  {
+   "id": "ph_p05",
+   "text": "Ho bisogno di parlare con il responsabile."
+  },
+  {
+   "id": "ph_p06",
+   "text": "Mi può mandare il documento per email?"
+  },
+  {
+   "id": "ph_p07",
+   "text": "Penso che sia meglio aspettare domani."
+  },
+  {
+   "id": "ph_p08",
+   "text": "Se avessi tempo, verrei volentieri con voi."
+  },
+  {
+   "id": "ph_p09",
+   "text": "Non sono d'accordo, ma capisco il tuo punto di vista."
+  },
+  {
+   "id": "ph_p10",
+   "text": "Il treno è in ritardo di venti minuti."
+  },
+  {
+   "id": "ph_p11",
+   "text": "Posso pagare con la carta di credito?"
+  },
+  {
+   "id": "ph_p12",
+   "text": "Vorrei un caffè e un bicchiere d'acqua, per favore."
+  },
+  {
+   "id": "ph_p13",
+   "text": "Ho mal di testa da questa mattina."
+  },
+  {
+   "id": "ph_p14",
+   "text": "Devo cambiare la prenotazione, è possibile?"
+  },
+  {
+   "id": "ph_p15",
+   "text": "Mi scusi per il ritardo, c'era traffico."
+  },
+  {
+   "id": "ph_p16",
+   "text": "Quanto costa la camera per una notte?"
+  },
+  {
+   "id": "ph_p17",
+   "text": "La colazione è inclusa nel prezzo?"
+  },
+  {
+   "id": "ph_p18",
+   "text": "Sto cercando un appartamento ammobiliato in centro."
+  },
+  {
+   "id": "ph_p19",
+   "text": "Le bollette sono escluse dall'affitto."
+  },
+  {
+   "id": "ph_p20",
+   "text": "Mi chiamo Kirollos e lavoro in un call center."
+  },
+  {
+   "id": "ph_p21",
+   "text": "Lavoro di notte, quindi dormo la mattina."
+  },
+  {
+   "id": "ph_p22",
+   "text": "Potresti aiutarmi con questa valigia?"
+  },
+  {
+   "id": "ph_p23",
+   "text": "Non vedo l'ora di andare in Italia."
+  },
+  {
+   "id": "ph_p24",
+   "text": "In bocca al lupo per il colloquio!"
+  },
+  {
+   "id": "ph_p25",
+   "text": "Ho già mangiato, grazie mille."
+  },
+  {
+   "id": "ph_p26",
+   "text": "Il conto, per favore, quando potete."
+  },
+  {
+   "id": "ph_p27",
+   "text": "Domani devo svegliarmi alle cinque."
+  },
+  {
+   "id": "ph_p28",
+   "text": "Mi sembra che questo posto sia troppo caro."
+  },
+  {
+   "id": "ph_p29",
+   "text": "Benché sia stanco, stasera esco con gli amici."
+  },
+  {
+   "id": "ph_p30",
+   "text": "Se avessi saputo prima, avrei organizzato tutto."
+  },
+  {
+   "id": "ph_p31",
+   "text": "Ho perso la coincidenza per Roma."
+  },
+  {
+   "id": "ph_p32",
+   "text": "Deve firmare qui e qui, per favore."
+  },
+  {
+   "id": "ph_p33",
+   "text": "Vorrei aprire un conto corrente, cosa devo fare?"
+  },
+  {
+   "id": "ph_p34",
+   "text": "Il pacco arriverà la settimana prossima."
+  },
+  {
+   "id": "ph_p35",
+   "text": "Sono stufo di fare sempre lo stesso lavoro."
+  },
+  {
+   "id": "ph_p36",
+   "text": "Ci vediamo davanti al bar alle otto."
+  },
+  {
+   "id": "ph_p37",
+   "text": "Non preoccuparti, ci penso io."
+  },
+  {
+   "id": "ph_p38",
+   "text": "La farmacia è aperta fino alle otto di sera."
+  },
+  {
+   "id": "ph_p39",
+   "text": "Mi può consigliare un buon ristorante qui vicino?"
+  },
+  {
+   "id": "ph_p40",
+   "text": "Secondo me, è meglio partire la mattina presto."
+  }
+ ]
+}
