@@ -570,10 +570,15 @@
     step();
   }
 
+  var KIND_LABEL = {
+    mcq: 'اختار المعنى', rev: 'اختار الكلمة', listen: 'سماع واختيار',
+    order: 'ترتيب جملة', fill: 'كمّل الفراغ', translate: 'ترجمة'
+  };
+
   function renderExercise(host, ex, num, total, next) {
     host.innerHTML = '';
     var c = el('div', 'card');
-    c.appendChild(el('div', 'small mut', 'تدريب ' + num + ' من ' + total));
+    c.appendChild(el('div', 'small mut', 'تدريب ' + num + ' من ' + total + ' · ' + (KIND_LABEL[ex.kind] || '')));
 
     if (ex.kind === 'mcq' || ex.kind === 'rev' || ex.kind === 'listen') {
       var q = el('div', 'q');
@@ -685,7 +690,7 @@
     if (ex.kind === 'fill') {
       var d = ex.drill;
       var q3 = el('div', 'q');
-      q3.appendChild(el('div', 'small mut', ex.hint + ' · ' + d.hint));
+      q3.appendChild(el('div', 'small mut', (ex.hint || 'كمّل الفراغ بالكلمة الصح') + ' · ' + d.hint));
       q3.appendChild(el('div', 'it', esc(d.before) + ' <b style="color:#f0cf7c">___</b> ' + esc(d.after)));
       q3.appendChild(el('div', 'small mut', esc(d.ar)));
       c.appendChild(q3);
